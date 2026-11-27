@@ -18,6 +18,7 @@ NetApp Cloud Tiering prend en charge plusieurs classes de stockage Google Cloud 
 
 
 
+[[supported-gcp-storage-classes]]
 == Classes de stockage GCP prises en charge
 
 Lorsque vous configurez la hiérarchisation des données vers GCP à partir de vos systèmes ONTAP sur site, Cloud Tiering utilise automatiquement la classe de stockage _Standard_ pour vos données inactives.  Cloud Tiering peut appliquer une règle de cycle de vie afin que les données passent de la classe de stockage _Standard_ à d'autres classes de stockage après un certain nombre de jours.  Vous pouvez choisir parmi les classes de stockage suivantes :
@@ -35,12 +36,14 @@ https://cloud.google.com/storage/docs/storage-classes["Découvrez les cours sur 
 
 
 
+[[supported-google-cloud-regions]]
 == Régions Google Cloud prises en charge
 
 Le Cloud Tiering prend en charge les régions suivantes.
 
 
 
+[[americas]]
 === Amériques
 
 * Iowa
@@ -54,6 +57,7 @@ Le Cloud Tiering prend en charge les régions suivantes.
 
 
 
+[[asia-pacific]]
 === Asie-Pacifique
 
 * Hong Kong
@@ -67,6 +71,7 @@ Le Cloud Tiering prend en charge les régions suivantes.
 
 
 
+[[europe]]
 === Europe
 
 * Belgique

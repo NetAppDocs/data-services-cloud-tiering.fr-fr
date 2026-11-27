@@ -18,6 +18,7 @@ NetApp Cloud Tiering prend en charge deux niveaux d'accès et la plupart des ré
 
 
 
+[[supported-azure-blob-access-tiers]]
 == Niveaux d'accès Azure Blob pris en charge
 
 Lorsque vous configurez la hiérarchisation des données vers Azure à partir de vos systèmes ONTAP locaux, Cloud Tiering utilise automatiquement le niveau d'accès _Hot_ pour vos données inactives.  La hiérarchisation du cloud peut appliquer une règle de cycle de vie afin que les données passent du niveau d'accès _chaud_ au niveau d'accès _froid_ après un certain nombre de jours.
@@ -30,6 +31,7 @@ https://docs.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview["En s
 
 
 
+[[supported-azure-regions]]
 == Régions Azure prises en charge
 
 La hiérarchisation du cloud est prise en charge dans toutes les régions Azure, à l'exception de la Chine, où Microsoft Azure est exploité par 21Vianet.

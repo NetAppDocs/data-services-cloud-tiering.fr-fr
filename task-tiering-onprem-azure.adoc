@@ -18,6 +18,7 @@ Libérez de l'espace sur vos clusters ONTAP locaux en transférant les données 
 
 
 
+[[quick-start]]
 == Démarrage rapide
 
 Commencez rapidement en suivant ces étapes ou faites défiler les sections restantes pour obtenir tous les détails.
@@ -47,6 +48,7 @@ Une fois votre période d'essai gratuite terminée, vous pouvez payer pour Cloud
 
 
 
+[[requirements]]
 == Exigences
 
 Vérifiez la compatibilité avec votre cluster ONTAP , configurez votre réseau et préparez votre stockage d'objets.
@@ -60,6 +62,8 @@ NOTE: La communication entre l'agent de la console et le stockage Blob est rése
 
 
 
+[[prepare-your-ontap-clusters]]
+[[preparing-your-ontap-clusters]]
 === Préparez vos clusters ONTAP
 
 Vos clusters ONTAP doivent répondre aux exigences suivantes lors du transfert de données vers le stockage Blob Azure.
@@ -102,6 +106,7 @@ NOTE: Cloud Tiering prend en charge les volumes FlexGroup , à partir d' ONTAP 9
 
 
 
+[[discover-an-ontap-cluster]]
 === Découvrez un cluster ONTAP
 
 Vous devez ajouter un système ONTAP local à la NetApp Console avant de pouvoir commencer la hiérarchisation des données froides.
@@ -110,6 +115,7 @@ https://docs.netapp.com/us-en/bluexp-ontap-onprem/task-discovering-ontap.html["A
 
 
 
+[[create-or-switch-agents]]
 === Créer ou changer d'agent
 
 Un agent est nécessaire pour acheminer les données vers le cloud.  Lors du transfert de données vers le stockage Blob Azure, vous pouvez utiliser un agent situé dans un réseau virtuel Azure ou dans vos locaux.  Vous devrez soit créer un nouvel agent, soit vous assurer que l'agent actuellement sélectionné se trouve dans Azure ou sur site.
@@ -121,6 +127,7 @@ Un agent est nécessaire pour acheminer les données vers le cloud.  Lors du tra
 
 
 
+[[verify-that-you-have-the-necessary-agent-permissions]]
 === Vérifiez que vous disposez des autorisations d'agent nécessaires.
 
 Si vous avez créé l'agent Console en utilisant la version 3.9.25 ou une version supérieure, alors tout est prêt. Le rôle personnalisé qui fournit les autorisations dont un agent a besoin pour gérer les ressources et les processus au sein de votre réseau Azure sera configuré par défaut. Voir le https://docs.netapp.com/us-en/console-setup-admin/reference-permissions-azure.html["autorisations de rôle personnalisées requises"^] et le https://docs.netapp.com/us-en/console-setup-admin/reference-permissions-azure.html#tiering["Autorisations spécifiques requises pour la hiérarchisation du cloud"^] .
@@ -129,6 +136,7 @@ Si vous avez créé l'agent à l'aide d'une version antérieure, vous devrez mod
 
 
 
+[[prepare-networking-for-the-console-agent]]
 === Préparer la mise en réseau pour l'agent de la console
 
 Assurez-vous que l’agent de console dispose des connexions réseau requises. L'agent peut être installé sur site ou dans Azure.
@@ -148,6 +156,7 @@ Il est recommandé de configurer un point de terminaison de service VNet vers le
 
 
 
+[[prepare-azure-blob-storage]]
 === Préparer le stockage Blob Azure
 
 Lorsque vous configurez la hiérarchisation, vous devez identifier le groupe de ressources que vous souhaitez utiliser, ainsi que le compte de stockage et le conteneur Azure qui appartiennent à ce groupe de ressources.  Un compte de stockage permet à Cloud Tiering de s'authentifier et d'accéder au conteneur Blob utilisé pour la hiérarchisation des données.
@@ -161,6 +170,7 @@ NOTE: Si vous prévoyez de configurer Cloud Tiering pour utiliser un niveau d'ac
 
 
 
+[[tier-inactive-data-from-your-first-cluster-to-azure-blob-storage]]
 == Stockez les données inactives de votre premier cluster dans le stockage Blob Azure.
 
 Une fois votre environnement Azure préparé, commencez à hiérarchiser les données inactives de votre premier cluster.

@@ -18,6 +18,7 @@ Libérez de l'espace sur vos clusters ONTAP sur site en transférant les donnée
 
 
 
+[[quick-start]]
 == Démarrage rapide
 
 Commencez rapidement en suivant ces étapes ou faites défiler les sections restantes pour obtenir tous les détails.
@@ -48,6 +49,7 @@ Une fois votre période d'essai gratuite terminée, vous pouvez payer pour Cloud
 
 
 
+[[requirements]]
 == Exigences
 
 Vérifiez la compatibilité avec votre cluster ONTAP , configurez votre réseau et préparez votre stockage d'objets.
@@ -61,6 +63,8 @@ NOTE: La communication entre l'agent et Google Cloud Storage concerne uniquement
 
 
 
+[[prepare-your-ontap-clusters]]
+[[preparing-your-ontap-clusters]]
 === Préparez vos clusters ONTAP
 
 Vos clusters ONTAP doivent répondre aux exigences suivantes lors du transfert de données vers Google Cloud Storage.
@@ -103,6 +107,7 @@ NOTE: La hiérarchisation du cloud prend en charge les volumes FlexGroup .  La c
 
 
 
+[[discover-an-ontap-cluster]]
 === Découvrez un cluster ONTAP
 
 Vous devez ajouter votre système ONTAP local à la NetApp Console avant de pouvoir commencer la hiérarchisation des données froides.
@@ -111,6 +116,7 @@ https://docs.netapp.com/us-en/bluexp-ontap-onprem/task-discovering-ontap.html["A
 
 
 
+[[create-or-switch-console-agents]]
 === Créer ou changer d'agents de console
 
 Un agent Console est nécessaire pour transférer les données vers le cloud.  Lors du transfert de données vers Google Cloud Storage, un agent doit être disponible dans un VPC Google Cloud Platform.  Vous devrez soit créer un nouvel agent, soit vous assurer que l'agent actuellement sélectionné se trouve dans Google Cloud.
@@ -121,6 +127,7 @@ Un agent Console est nécessaire pour transférer les données vers le cloud.  L
 
 
 
+[[prepare-networking-for-the-console-agent]]
 === Préparer la mise en réseau pour l'agent de la console
 
 Assurez-vous que l’agent de console dispose des connexions réseau requises.
@@ -140,6 +147,8 @@ https://cloud.google.com/vpc/docs/configure-private-google-access["Accès privé
 
 
 
+[[prepare-google-cloud-storage]]
+[[preparing-google-cloud-storage]]
 === Préparer Google Cloud Storage
 
 Lors de la configuration de la hiérarchisation, vous devez fournir des clés d'accès au stockage pour un compte de service disposant des autorisations d'administrateur de stockage.  Un compte de service permet à Cloud Tiering de s'authentifier et d'accéder aux compartiments Cloud Storage utilisés pour la hiérarchisation des données. Les clés sont nécessaires pour que Google Cloud Storage sache qui fait la demande.
@@ -164,6 +173,7 @@ Vous devrez saisir ces clés ultérieurement, lors de la configuration de la hi�
 
 
 
+[[tier-inactive-data-from-your-first-cluster-to-google-cloud-storage]]
 == Stockez les données inactives de votre premier cluster dans Google Cloud Storage.
 
 Une fois votre environnement Google Cloud configuré, commencez à hiérarchiser les données inactives de votre premier cluster.

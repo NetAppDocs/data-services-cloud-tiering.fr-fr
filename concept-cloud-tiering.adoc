@@ -38,6 +38,7 @@ https://www.netapp.com/data-services/tiering/tco-calculator/["Utilisez le calcul
 
 
 
+[[netapp-console]]
 == NetApp Console
 
 La NetApp Cloud Tiering est accessible via la NetApp Console.
@@ -50,6 +51,7 @@ Apprenez-en davantage sur le https://docs.netapp.com/us-en/bluexp-setup-admin/co
 
 
 
+[[features]]
 == Caractéristiques
 
 Cloud Tiering offre l'automatisation, la surveillance, les rapports et une interface de gestion commune :
@@ -71,6 +73,7 @@ TIP: Les systèmes Cloud Volumes ONTAP sont en lecture seule depuis Cloud Tierin
 
 
 
+[[supported-object-storage-providers]]
 == Fournisseurs de stockage d'objets pris en charge
 
 Vous pouvez transférer les données inactives d'un système ONTAP sur site vers les fournisseurs de stockage d'objets suivants :
@@ -89,6 +92,7 @@ NOTE: Vous pouvez répartir les données des volumes NAS vers le cloud public ou
 
 
 
+[[object-storage-tiers]]
 === niveaux de stockage d'objets
 
 Les clusters ONTAP peuvent hiérarchiser les données inactives vers un seul magasin d'objets ou vers plusieurs magasins d'objets.  Lors de la configuration de la hiérarchisation des données, vous avez la possibilité d'ajouter un nouveau compartiment/conteneur ou de sélectionner un compartiment/conteneur existant, ainsi qu'une classe de stockage ou un niveau d'accès.
@@ -105,6 +109,7 @@ NOTE: Vous ne pouvez pas sélectionner de règles de cycle de vie pour les donn�
 
 
 
+[[pricing-and-licenses]]
 == Tarifs et licences
 
 Payez votre service de hiérarchisation cloud via un abonnement à la carte, un abonnement annuel, une licence de hiérarchisation NetApp personnalisée ou une combinaison de ces options.  Un essai gratuit de 30 jours est disponible pour votre premier cluster si vous ne possédez pas de licence.
@@ -117,6 +122,7 @@ https://bluexp.netapp.com/pricing#tiering["Voir les détails des prix"^].
 
 
 
+[[30-day-free-trial]]
 === Essai gratuit de 30 jours
 
 Si vous ne possédez pas de licence Cloud Tiering, un essai gratuit de 30 jours du système de hiérarchisation commence lorsque vous configurez ce système pour votre premier cluster.  Une fois la période d'essai gratuite de 30 jours terminée, vous devrez payer pour les différents niveaux de service via un abonnement à la carte, un abonnement annuel, une licence BYOL ou une combinaison de ces options.
@@ -125,6 +131,7 @@ Si votre période d'essai gratuite se termine et que vous ne vous êtes pas abon
 
 
 
+[[pay-as-you-go-subscription]]
 === Abonnement à la carte
 
 Cloud Tiering propose une licence basée sur la consommation, selon un modèle de paiement à l'utilisation.  Après avoir souscrit un abonnement via la plateforme de votre fournisseur de cloud, vous payez par Go pour des données échelonnées ; il n’y a pas de paiement initial. Vous êtes facturé par votre fournisseur cloud via votre facture mensuelle.
@@ -147,6 +154,7 @@ link:task-licensing-cloud-tiering.html["Découvrez comment configurer un abonnem
 
 
 
+[[annual-contract]]
 === Contrat annuel
 
 Cloud Tiering propose un contrat annuel pour le stockage des données inactives sur Amazon S3 ou Azure.  Il est disponible pour des durées de 1, 2 ou 3 ans.
@@ -155,6 +163,7 @@ Les contrats annuels ne sont actuellement pas pris en charge lors du passage à 
 
 
 
+[[bring-your-own-license]]
 === Apportez votre propre permis
 
 Apportez votre propre licence en achetant une licence *Cloud Tiering* auprès de NetApp (anciennement connue sous le nom de licence « Cloud Tiering »).  Vous pouvez acheter des licences d'une durée de 1, 2 ou 3 ans et spécifier n'importe quel niveau de capacité de stockage (à partir d'un minimum de 10 Tio).  La licence BYOL Cloud Tiering est une licence _flottante_ que vous pouvez utiliser sur plusieurs clusters ONTAP sur site.  La capacité totale de hiérarchisation que vous définissez dans votre licence Cloud Tiering peut être utilisée par tous vos clusters sur site.
@@ -168,6 +177,7 @@ NOTE: À compter d'août 2021, l'ancienne licence *FabricPool* a été remplacé
 
 
 
+[[how-cloud-tiering-works]]
 == Comment fonctionne le cloud hiérarchisé ?
 
 Cloud Tiering est un service géré par NetApp qui utilise la technologie FabricPool pour hiérarchiser automatiquement les données inactives (froides) de vos clusters ONTAP sur site vers le stockage d'objets dans votre cloud public ou privé.  Les connexions à ONTAP s'effectuent depuis un agent de console.
@@ -188,6 +198,7 @@ De manière générale, le Cloud Tiering fonctionne comme suit :
 
 
 
+[[volume-tiering-policies]]
 === Politiques de hiérarchisation des volumes
 
 Lorsque vous sélectionnez les volumes que vous souhaitez hiérarchiser, vous choisissez une _stratégie de hiérarchisation des volumes_ à appliquer à chaque volume.  Une politique de hiérarchisation détermine si les blocs de données utilisateur d'un volume sont déplacés vers le cloud et, le cas échéant, quand.

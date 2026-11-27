@@ -4,12 +4,14 @@
 
 
 
+[[licensing-tab-has-been-removed]]
 === L'onglet « Licence » a été supprimé.
 
 L'onglet « Licences » a été supprimé de l'interface de gestion des niveaux dans le cloud.  Toutes les licences pour les abonnements à la carte (PAYGO) sont désormais accessibles depuis le tableau de bord Cloud Tiering On-Premises.  Cette page contient également un lien vers le BlueXP digital wallet qui vous permet de consulter et de gérer vos licences BYOL (Bring-Your-Own Licenses) pour la gestion du Cloud Tiering.
 
 
 
+[[tiering-tabs-have-been-renamed-and-updated]]
 === Les onglets de hiérarchisation ont été renommés et mis à jour.
 
 L'onglet « Tableau de bord des clusters » a été renommé « Clusters », et l'onglet « Vue d'ensemble sur site » a été renommé « Tableau de bord sur site ».  Ces pages contiennent des informations supplémentaires qui vous aideront à évaluer si vous pouvez optimiser votre espace de stockage grâce à une configuration de hiérarchisation supplémentaire.

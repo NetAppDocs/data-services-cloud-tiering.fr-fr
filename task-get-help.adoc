@@ -7,7 +7,7 @@ summary: 'NetApp fournit un support pour la NetApp Console de différentes mani�
 = Obtenir de l'aide
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/console-family/media/
 
 
 [role="lead"]
@@ -15,6 +15,7 @@ NetApp fournit un support pour NetApp Console et ses services cloud de diverses 
 
 
 
+[[get-support-for-a-cloud-provider-file-service]]
 == Obtenir de l'aide pour un service de fichiers d'un fournisseur cloud
 
 Pour obtenir une assistance technique relative à un service de fichiers de fournisseur cloud, à son infrastructure ou à toute solution utilisant le service, reportez-vous à la documentation de ce produit.
@@ -28,6 +29,7 @@ Pour bénéficier d'un support technique spécifique à NetApp et à ses solutio
 
 
 
+[[use-self-support-options]]
 == Utiliser les options d'auto-assistance
 
 Ces options sont disponibles gratuitement, 24 heures sur 24, 7 jours sur 7 :
@@ -48,6 +50,7 @@ Rejoignez la communauté NetApp Console pour suivre les discussions en cours ou 
 
 
 
+[[create-a-case-with-netapp-support]]
 == Créer un dossier auprès du support NetApp
 
 En plus des options d’auto-assistance ci-dessus, vous pouvez travailler avec un spécialiste du support NetApp pour résoudre tout problème après avoir activé le support.
@@ -84,7 +87,7 @@ Les pièces jointes sont limitées à 25 Mo par fichier. Les extensions de fichi
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/screenshot-create-case.png["Capture d'écran du formulaire Créer un cas qui vous permet de créer un cas auprès du support NetApp ."]
+image:screenshot-create-case.png["Capture d'écran du formulaire Créer un cas qui vous permet de créer un cas auprès du support NetApp ."]
 
 
 
@@ -104,6 +107,7 @@ Cette erreur peut signifier que le compte NSS et la société d'enregistrement �
 
 
 
+[[manage-your-support-cases]]
 == Gérez vos cas d'assistance
 
 Vous pouvez afficher et gérer les cas d'assistance actifs et résolus directement depuis la console. Vous pouvez gérer les cas associés à votre compte NSS et à votre entreprise.
@@ -137,10 +141,10 @@ La page *Gestion des cas* affiche les cas ouverts liés au compte NSS associé �
 ** Sous *Cas de l'organisation*, sélectionnez *Afficher* pour afficher tous les cas associés à votre entreprise.
 ** Modifiez la plage de dates en choisissant une plage de dates exacte ou en choisissant une période différente.
 ** Filtrer le contenu des colonnes.
-** Modifiez les colonnes qui apparaissent dans le tableau en sélectionnantimage:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-table-columns.png["L'icône plus qui apparaît dans le tableau"] et ensuite choisir les colonnes que vous souhaitez afficher.
+** Modifiez les colonnes affichées dans le tableau en sélectionnant image:icon-table-columns.png["L'icône plus qui apparaît dans le tableau"] puis en choisissant les colonnes que vous souhaitez afficher.
 
 
-. Gérer un dossier existant en sélectionnantimage:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-table-action.png["Une icône avec trois points qui apparaît dans la dernière colonne du tableau"] et en sélectionnant l’une des options disponibles :
+. Gérez un dossier existant en sélectionnant image:icon-table-action.png["Une icône avec trois points qui apparaît dans la dernière colonne du tableau"] l'une des options disponibles :
 +
 ** *Voir le cas* : Afficher tous les détails sur un cas spécifique.
 ** *Mettre à jour les notes du cas* : fournissez des détails supplémentaires sur votre problème ou sélectionnez *Télécharger des fichiers* pour joindre jusqu'à un maximum de cinq fichiers.

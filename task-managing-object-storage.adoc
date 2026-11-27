@@ -18,6 +18,7 @@ Une fois que vous avez configuré vos clusters ONTAP sur site pour hiérarchiser
 
 
 
+[[view-object-stores-configured-for-a-cluster]]
 == Afficher les magasins d'objets configurés pour un cluster
 
 Vous pouvez consulter tous les magasins d'objets configurés pour chaque cluster et les agrégats auxquels ils sont rattachés.
@@ -35,6 +36,8 @@ image:screenshot_tiering_object_store_view.png["Une capture d'écran montrant le
 
 
 
+[[add-a-new-object-store]]
+[[adding-a-new-object-store]]
 == Ajouter un nouveau magasin d'objets
 
 Vous pouvez ajouter un nouveau stockage d'objets pour les agrégats dans votre cluster.  Une fois créé, vous pouvez l'associer à un agrégat.
@@ -87,6 +90,8 @@ Vous pouvez désormais connecter le magasin d'objets à un agrégat de votre clu
 
 
 
+[[attach-a-second-object-store-to-an-aggregate-for-mirroring]]
+[[attaching-a-second-object-store-to-an-aggregate-for-mirroring]]
 == Ajoutez un deuxième magasin d'objets à un agrégat pour la mise en miroir.
 
 Vous pouvez connecter un deuxième magasin d'objets à un agrégat pour créer un miroir FabricPool afin de répartir les données de manière synchrone entre deux magasins d'objets.  Vous devez avoir un magasin d'objets déjà connecté à l'agrégat. https://docs.netapp.com/us-en/ontap/fabricpool/create-mirror-task.html["Découvrez-en plus sur les miroirs FabricPool"^] .
@@ -114,6 +119,8 @@ L'état du miroir affichera « Synchronisation en cours » pendant la synchron
 
 
 
+[[swap-the-primary-and-mirror-object-store]]
+[[swapping-the-primary-and-mirror-object-store]]
 == Échangez le magasin d'objets principal et le magasin d'objets miroir
 
 Vous pouvez remplacer le magasin d'objets principal et le magasin d'objets miroir par un agrégat.  Le miroir du magasin d'objets devient le miroir primaire, et le miroir primaire d'origine devient le miroir.
@@ -132,6 +139,8 @@ image:screenshot_tiering_mirror_swap.png["Capture d'écran montrant l'option Des
 
 
 
+[[remove-a-mirror-object-store-from-an-aggregate]]
+[[removing-a-mirror-object-store-from-an-aggregate]]
 == Supprimer un magasin d'objets miroir d'un agrégat
 
 Vous pouvez supprimer un miroir FabricPool si vous n'avez plus besoin de répliquer vers un stockage d'objets supplémentaire.
@@ -154,6 +163,7 @@ NOTE: Lorsque vous supprimez le magasin d'objets miroir d'une configuration Metr
 
 
 
+[[migrate-your-tiered-data-to-a-different-cloud-provider]]
 == Migrez vos données hiérarchisées vers un autre fournisseur de cloud.
 
 Le Cloud Tiering vous permet de migrer facilement vos données hiérarchisées vers un autre fournisseur de cloud.  Par exemple, si vous souhaitez migrer d'Amazon S3 vers Azure Blob, vous pouvez suivre les étapes ci-dessus dans cet ordre :

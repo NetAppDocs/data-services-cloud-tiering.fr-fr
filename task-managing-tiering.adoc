@@ -18,6 +18,8 @@ Maintenant que vous avez configuré la hiérarchisation des données à partir d
 
 
 
+[[review-tiering-info-for-a-cluster]]
+[[reviewing-tiering-info-for-a-cluster]]
 == Consulter les informations de hiérarchisation d'un cluster
 
 Vérifiez les données dans le cloud, sur les disques, ou la quantité de données chaudes et froides sur les disques du cluster.  Vous pouvez également consulter la quantité de données chaudes et froides sur les disques du cluster.  Cloud Tiering fournit ces informations pour chaque cluster.
@@ -45,6 +47,8 @@ image:screenshot_tiering_aiq_fabricpool_info.png["Capture d'écran affichant les
 
 
 
+[[tier-data-from-additional-volumes]]
+[[tiering-data-from-additional-volumes]]
 == Données de niveau provenant de volumes supplémentaires
 
 Configurez la hiérarchisation des données pour des volumes supplémentaires à tout moment, par exemple après avoir créé un nouveau volume.
@@ -82,6 +86,8 @@ ONTAP commence à transférer les données des volumes sélectionnés vers le cl
 
 
 
+[[change-a-volumes-tiering-policy]]
+[[changing-a-volumes-tiering-policy]]
 == Modifier la politique de hiérarchisation d'un volume
 
 Modifier la politique de hiérarchisation d'un volume change la façon dont ONTAP hiérarchise les données froides vers le stockage objet.  Le changement commence dès l'instant où vous modifiez la politique.  Cela modifie uniquement le comportement de hiérarchisation ultérieur du volume ; cela ne déplace pas rétroactivement les données vers le niveau cloud.
@@ -106,6 +112,8 @@ ONTAP modifie la politique de hiérarchisation et commence à hiérarchiser les 
 
 
 
+[[change-the-network-bandwidth-available-to-upload-inactive-data-to-object-storage]]
+[[changing-the-network-bandwidth-available-to-upload-inactive-data-to-object-storage]]
 == Modifier la bande passante réseau disponible pour le transfert des données inactives vers le stockage d'objets
 
 Lorsque vous activez la hiérarchisation cloud pour un cluster, ONTAP peut par défaut utiliser une quantité illimitée de bande passante pour transférer les données inactives des volumes du système vers le stockage objet.  Si la hiérarchisation du trafic affecte la charge de travail des utilisateurs, limitez la bande passante réseau utilisée pendant le transfert.  Vous pouvez choisir une valeur comprise entre 1 et 10 000 Mbps comme débit de transfert maximal.
@@ -125,6 +133,7 @@ Ce paramètre n'affecte pas la bande passante allouée aux autres clusters qui h
 
 
 
+[[download-a-tiering-report-for-your-volumes]]
 == Téléchargez un rapport de hiérarchisation pour vos volumes
 
 Téléchargez un rapport de la page Tier Volumes afin de pouvoir consulter l'état de hiérarchisation de tous les volumes sur les clusters que vous gérez.  Il suffit de sélectionnerimage:button_download.png["Télécharger"] bouton.  Cloud Tiering génère un fichier .CSV que vous pouvez consulter et envoyer à d'autres groupes selon les besoins. Le fichier .CSV comprend jusqu'à 10 000 lignes de données.
@@ -133,6 +142,8 @@ image:screenshot_tiering_report_download.png["Capture d'écran montrant comment 
 
 
 
+[[migrate-data-from-the-cloud-tier-back-to-the-performance-tier]]
+[[migrating-data-from-the-cloud-tier-back-to-the-performance-tier]]
 == Migrer les données du niveau cloud vers le niveau de performance
 
 Les données hiérarchisées accessibles depuis le cloud peuvent être « réchauffées » et réintégrées au niveau de performance.  Toutefois, si vous souhaitez promouvoir de manière proactive des données du niveau cloud vers le niveau de performance, vous pouvez le faire dans la boîte de dialogue _Stratégie de hiérarchisation_.  Cette fonctionnalité est disponible à partir d' ONTAP 9.8 et versions ultérieures.
@@ -170,6 +181,8 @@ La politique de hiérarchisation est modifiée et les données hiérarchisées c
 
 
 
+[[manage-tiering-settings-on-aggregates]]
+[[managing-tiering-settings-on-aggregates]]
 == Gérer les paramètres de hiérarchisation des agrégats
 
 Chaque agrégat de vos systèmes ONTAP sur site possède deux paramètres que vous pouvez ajuster : le seuil de remplissage hiérarchisé et l’activation ou non du signalement des données inactives.
@@ -207,6 +220,7 @@ image:screenshot_tiering_modify_aggregate.png["Capture d'écran montrant un curs
 
 
 
+[[fix-operational-health]]
 == Améliorer l'état opérationnel
 
 En cas de défaillance, Cloud Tiering affiche un état de santé opérationnel « Échec » sur le tableau de bord du cluster.  L'état de santé reflète le fonctionnement du système ONTAP et de la NetApp Console.
@@ -224,6 +238,8 @@ En cas de défaillance, Cloud Tiering affiche un état de santé opérationnel �
 
 
 
+[[discover-additional-clusters-from-cloud-tiering]]
+[[discovering-additional-clusters-from-cloud-tiering]]
 == Découvrez d'autres clusters grâce à la hiérarchisation du cloud.
 
 Vous pouvez ajouter vos clusters ONTAP locaux non découverts à la console depuis la page Tiering _Cluster_ afin de pouvoir activer la hiérarchisation pour le cluster.
@@ -260,6 +276,7 @@ Vous pouvez activer le service de hiérarchisation ou d'autres services pour ce 
 
 
 
+[[search-for-a-cluster-across-all-console-agents]]
 == Recherchez un cluster parmi tous les agents de la console.
 
 Si vous utilisez plusieurs agents pour gérer l'ensemble du stockage de votre environnement, certains clusters sur lesquels vous souhaitez implémenter la hiérarchisation peuvent se trouver sur un autre agent.  Si vous ne savez pas quel agent gère un cluster donné, vous pouvez effectuer une recherche parmi tous les agents à l'aide de Cloud Tiering.

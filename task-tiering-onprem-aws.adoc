@@ -18,6 +18,7 @@ Libérez de l'espace sur vos clusters ONTAP sur site en transférant les donnée
 
 
 
+[[quick-start]]
 == Démarrage rapide
 
 Pour démarrer rapidement, suivez ces étapes.  Les détails de chaque étape sont fournis dans les sections suivantes de ce sujet.
@@ -65,6 +66,7 @@ Une fois votre période d'essai gratuite terminée, vous pouvez payer pour Cloud
 
 
 
+[[network-diagrams-for-connection-options]]
 == Schémas de réseau pour les options de connexion
 
 Vous pouvez utiliser deux méthodes de connexion lors de la configuration de la hiérarchisation des systèmes ONTAP sur site vers AWS S3.
@@ -86,12 +88,14 @@ NOTE: La communication entre un agent et S3 est réservée à la configuration d
 
 
 
+[[prepare-your-console-agent]]
 == Préparez votre agent de console
 
 L'agent active les fonctionnalités de hiérarchisation depuis la NetApp Console.  Un agent est nécessaire pour hiérarchiser vos données ONTAP inactives.
 
 
 
+[[create-or-switch-agents]]
 === Créer ou changer d'agent
 
 Si vous avez déjà un agent déployé dans votre VPC AWS ou sur vos locaux, alors tout est prêt.  Sinon, vous devrez créer un agent dans l'un de ces emplacements pour transférer les données ONTAP vers le stockage AWS S3.  Vous ne pouvez pas utiliser un agent déployé chez un autre fournisseur de cloud.
@@ -103,6 +107,7 @@ Si vous avez déjà un agent déployé dans votre VPC AWS ou sur vos locaux, alo
 
 
 
+[[agent-networking-requirements]]
 === exigences de mise en réseau des agents
 
 * Assurez-vous que le réseau sur lequel l'agent est installé autorise les connexions suivantes :
@@ -117,12 +122,15 @@ Si vous avez déjà un agent déployé dans votre VPC AWS ou sur vos locaux, alo
 
 
 
+[[prepare-your-ontap-cluster]]
+[[preparing-your-ontap-clusters]]
 == Préparez votre cluster ONTAP
 
 Vos clusters ONTAP doivent répondre aux exigences suivantes lors du transfert de données vers Amazon S3.
 
 
 
+[[ontap-requirements]]
 === Exigences ONTAP
 
 Plateformes ONTAP prises en charge::
@@ -149,6 +157,7 @@ NOTE: Cloud Tiering prend en charge les volumes FlexGroup à partir d' ONTAP 9.5
 
 
 
+[[cluster-networking-requirements]]
 === exigences de mise en réseau du cluster
 
 * Le cluster nécessite une connexion HTTPS entrante de l'agent de console au LIF de gestion du cluster.
@@ -175,6 +184,7 @@ Tous les LIF interclusters au sein de l'espace IP doivent avoir accès au magasi
 
 
 
+[[discover-your-ontap-cluster-in-netapp-console]]
 === Découvrez votre cluster ONTAP dans la NetApp Console
 
 Vous devez découvrir votre cluster ONTAP local dans la NetApp Console avant de pouvoir commencer à hiérarchiser les données froides vers le stockage objet. Vous devrez connaître l’adresse IP de gestion du cluster et le mot de passe du compte utilisateur administrateur pour ajouter le cluster.
@@ -183,6 +193,7 @@ https://docs.netapp.com/us-en/bluexp-ontap-onprem/task-discovering-ontap.html["A
 
 
 
+[[prepare-your-aws-environment]]
 == Préparez votre environnement AWS
 
 Lorsque vous configurez la hiérarchisation des données pour un nouveau cluster, il vous est demandé si vous souhaitez que le service crée un compartiment S3 ou si vous préférez sélectionner un compartiment S3 existant dans le compte AWS où l'agent est configuré.  Le compte AWS doit disposer des autorisations et d'une clé d'accès que vous pouvez saisir dans Cloud Tiering.  Le cluster ONTAP utilise la clé d'accès pour hiérarchiser les données à l'intérieur et à l'extérieur de S3.
@@ -194,6 +205,7 @@ NOTE: Si vous prévoyez de configurer Cloud Tiering pour utiliser une classe de 
 
 
 
+[[set-up-s3-permissions]]
 === Configurer les autorisations S3
 
 Vous devrez configurer deux ensembles d’autorisations :
@@ -248,6 +260,7 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html
 
 
 
+[[configure-your-system-for-a-private-connection-using-a-vpc-endpoint-interface]]
 === Configurez votre système pour une connexion privée à l'aide d'une interface de point de terminaison VPC
 
 Si vous prévoyez d'utiliser une connexion Internet publique standard, toutes les autorisations sont configurées par l'agent et vous n'avez rien d'autre à faire. Ce type de connexion est illustré dans le<<Schémas de réseau pour les options de connexion,premier diagramme ci-dessus>> .
@@ -300,6 +313,7 @@ Please enter Certificate: Press <Enter> when done
 
 
 
+[[tier-inactive-data-from-your-first-cluster-to-amazon-s3]]
 == Stockez les données inactives de votre premier cluster sur Amazon S3.
 
 Une fois votre environnement AWS préparé, commencez à hiérarchiser les données inactives de votre premier cluster.
